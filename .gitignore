@@ -1,0 +1,18 @@
+# Data
+*.csv
+*.csv.gz
+
+# Predictions
+submission-top10.txt
+
+# Competition materials
+info.md
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+
+# CatBoost
+catboost_info/
