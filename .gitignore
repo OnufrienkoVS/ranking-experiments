@@ -3,7 +3,7 @@
 *.csv.gz
 
 # Predictions
-submission-top10.txt
+submission-top10*.txt
 
 # Competition materials
 info.md
